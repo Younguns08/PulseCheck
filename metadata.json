@@ -1,0 +1,5 @@
+{
+  "name": "Fractal Breath",
+  "description": "An interactive visualization for tracking and influencing mood through generative art and breathing exercises. Combines a 'PulseCheck' for collective mood tracking with 'Stoke' creative prompts.",
+  "requestFramePermissions": []
+}
